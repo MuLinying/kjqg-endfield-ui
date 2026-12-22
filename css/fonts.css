@@ -1,0 +1,46 @@
+/*
+ * 科技强国主题网站 · 本地字体声明
+ * 仅使用 @font-face 引入随包附带的开源 woff2 字体，离线可用。
+ */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../assets/fonts/archivo-expanded.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("../assets/fonts/outfit.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("../assets/fonts/outfit.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("../assets/fonts/outfit.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+}

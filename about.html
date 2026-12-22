@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于本站 · 科技强国主题网站</title>
+  <meta name="description" content="关于本站：作业说明、页面清单、设计说明、关键代码、数据来源、自检清单、截图与学习反馈表单。">
+  <meta name="author" content="科技强国主题网站">
+  <meta name="keywords" content="科技强国,HTML5,CSS3,课程作业,主题网站">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- 左侧固定导航：当前页链接添加 current 类 -->
+  <div class="site">
+    <aside class="rail">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">科</span>
+        <span class="brand-text">
+          <span class="brand-name">科技强国</span>
+          <span class="brand-en">SCI-TECH POWER</span>
+        </span>
+      </a>
+      <p class="rail-caption"><span>Index</span><span>07 Pages</span></p>
+      <nav class="rail-nav">
+        <a class="nav-link" href="index.html">
+          <span class="nav-no">01</span>
+          <span class="nav-text">
+            <span class="nav-name">总览</span>
+            <span class="nav-en">Overview</span>
+          </span>
+        </a>
+        <a class="nav-link" href="space.html">
+          <span class="nav-no">02</span>
+          <span class="nav-text">
+            <span class="nav-name">逐梦九天</span>
+            <span class="nav-en">Space</span>
+          </span>
+        </a>
+        <a class="nav-link" href="ocean.html">
+          <span class="nav-no">03</span>
+          <span class="nav-text">
+            <span class="nav-name">向海图强</span>
+            <span class="nav-en">Ocean</span>
+          </span>
+        </a>
+        <a class="nav-link" href="digital.html">
+          <span class="nav-no">04</span>
+          <span class="nav-text">
+            <span class="nav-name">数智跃迁</span>
+            <span class="nav-en">Digital</span>
+          </span>
+        </a>
+        <a class="nav-link" href="innovation.html">
+          <span class="nav-no">05</span>
+          <span class="nav-text">
+            <span class="nav-name">创新生态</span>
+            <span class="nav-en">Innovation</span>
+          </span>
+        </a>
+        <a class="nav-link" href="life.html">
+          <span class="nav-no">06</span>
+          <span class="nav-text">
+            <span class="nav-name">科技为民</span>
+            <span class="nav-en">Life</span>
+          </span>
+        </a>
+        <a class="nav-link current" href="about.html">
+          <span class="nav-no">07</span>
+          <span class="nav-text">
+            <span class="nav-name">关于本站</span>
+            <span class="nav-en">About</span>
+          </span>
+        </a>
+      </nav>
+      <div class="rail-tools">
+        <a class="rail-top" href="#top"><span>回到顶部 ↑</span><b>TOP</b></a>
+        <p class="rail-note">科技强国主题网站<br>课程作业 · 2026.12</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <div class="main" id="main">
+      <!-- 子页主视觉 -->
+      <div class="hero page-hero">
+        <div class="hero-inner">
+          <div class="topline clearfix">
+            <div class="topline-left"><span class="topline-dot"></span><span>CHAPTER 07 / 关于本站</span></div>
+            <div class="topline-right"><span>重构说明 · 数据来源 · 代码</span><span>2026.12</span></div>
+          </div>
+          <div class="hero-main clearfix">
+            <div class="hero-copy">
+              <p class="crumbs"><a href="index.html">首页</a><span class="sep">/</span><span>07 关于本站</span></p>
+              <p class="page-label"><b>07</b> FIELD NOTES / ABOUT</p>
+              <div class="page-title"><span>关于</span><span class="shift">本站</span></div>
+              <p class="hero-display">ABOUT THIS FIELD NOTES SITE</p>
+              <p class="hero-lede">本站是“科技强国”主题课程作业，共 7 个页面，采用 div + CSS 浮动与定位布局，所有页面通过相对路径相互链接。页面仅使用 HTML5 与 CSS3 课程第 1—7 章知识点重构，不依赖 JavaScript、Flex、Grid 或第三方框架；所有数据图与示意图均为原创 SVG。</p>
+              <div class="hero-actions">
+                <a class="btn" href="#structure">查看页面清单 <span class="arrow">↓</span></a>
+                <a class="text-link" href="index.html">返回首页 <span class="arrow">↗</span></a>
+              </div>
+              <ul class="facts clearfix">
+                <li><strong>7 页</strong><span>首页 + 6 个子页</span></li>
+                <li><strong>0 行</strong><span>JavaScript 脚本</span></li>
+                <li><strong>div + CSS</strong><span>浮动与定位布局</span></li>
+                <li><strong>科技强国</strong><span>主题网站名称</span></li>
+              </ul>
+            </div>
+            <div class="hero-figure">
+              <figure>
+                <div class="plate">
+                  <img src="assets/site-structure.svg" alt="原创站点结构图：首页 index.html 连接逐梦九天、向海图强、数智跃迁、创新生态、科技为民、关于本站六个页面，页脚 h1 显示“科技强国”" width="720" height="580">
+                </div>
+                <figcaption class="figcap clearfix"><b>图 01</b><span>科技强国主题网站结构示意（原创）</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="hero-ghost">ABOUT</div>
+      </div>
+
+      <!-- 01 项目概览 -->
+      <section class="section" id="overview">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">01</span>PROJECT BRIEF</p>
+            <h2>一份关于“科技强国”的网页作业</h2>
+            <p class="section-desc">围绕课程作业要求，本站从主题、页面数量、布局方式、链接、导航当前态、页脚标题一、说明文档、截图与提交包命名逐项落实。</p>
+          </header>
+          <div class="info-layout clearfix">
+            <div class="info-left">
+              <h3 class="subhead subhead-line">作业基本信息</h3>
+              <dl class="kv">
+                <div class="kv-row"><dt>课程作业</dt><dd>网页设计与制作 · 主题网站</dd></div>
+                <div class="kv-row"><dt>网站主题</dt><dd>科技强国</dd></div>
+                <div class="kv-row"><dt>网站名称</dt><dd>科技强国主题网站</dd></div>
+                <div class="kv-row"><dt>页面数量</dt><dd>7 个页面（首页 + 6 个子页）</dd></div>
+                <div class="kv-row"><dt>布局方式</dt><dd>div + CSS 布局（浮动、清除浮动、定位）</dd></div>
+                <div class="kv-row"><dt>样式技术</dt><dd>HTML5 + CSS3（无 JavaScript、无框架）</dd></div>
+                <div class="kv-row"><dt>视觉风格</dt><dd>纸白、墨黑与信号黄的工业编辑风</dd></div>
+                <div class="kv-row"><dt>提交包名</dt><dd>科技强国主题网站.zip</dd></div>
+              </dl>
+              <p class="note note-yellow"><strong>声明：</strong>本站为课程作业作品，非官方站点；所有图表为原创示意图，仅用于教学展示与主题表达，不构成任何投资或政策建议。</p>
+            </div>
+            <div class="info-right">
+              <h3 class="subhead subhead-line">作业要求对照</h3>
+              <ol class="rows">
+                <li class="rows-item">
+                  <span class="rows-no">01</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">主题统一、美观、积极向上</h4>
+                    <p class="rows-desc">围绕“科技强国”主题，采用统一的纸白、墨黑与信号黄视觉系统，内容聚焦创新成就与民用场景。</p>
+                  </div>
+                </li>
+                <li class="rows-item">
+                  <span class="rows-no">02</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">符合网站命名习惯</h4>
+                    <p class="rows-desc">各页面采用语义化英文文件名：index、space、ocean、digital、innovation、life、about。</p>
+                  </div>
+                </li>
+                <li class="rows-item">
+                  <span class="rows-no">03</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">至少 5—10 张网页，链接正常</h4>
+                    <p class="rows-desc">共 7 个页面；左侧导航、章节索引、底部翻页和页脚导航均使用相对路径，可离线互相跳转。</p>
+                  </div>
+                </li>
+                <li class="rows-item">
+                  <span class="rows-no">04</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">div + CSS 布局</h4>
+                    <p class="rows-desc">页面骨架由 div、aside、nav、footer 等块级元素构成，使用 float、clear、position 与 display 完成单列、两列、三列布局。</p>
+                  </div>
+                </li>
+                <li class="rows-item">
+                  <span class="rows-no">05</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">导航栏显示当前链接状态</h4>
+                    <p class="rows-desc">当前页链接标记 class="current"，显示为黄底墨字、粗体与左侧墨条，并提供 :hover 与 :active 状态；页脚导航同步高亮。</p>
+                  </div>
+                </li>
+                <li class="rows-item">
+                  <span class="rows-no">06</span>
+                  <div class="rows-body">
+                    <h4 class="rows-title">页脚用标题一显示站点名称</h4>
+                    <p class="rows-desc">每一页的页脚均包含且仅包含一个真实 h1：&lt;h1 class="footer-id"&gt;科技强国&lt;/h1&gt;；页面主标题使用 div 呈现。</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 页面清单 -->
+      <section class="section section-gray" id="structure">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">02</span>SITE MAP</p>
+            <h2>七个页面与清晰的内容分工</h2>
+            <p class="section-desc">首页负责总览与导航，六个子页分别从航天、深海能源、数智、创新生态、民生科技和作业说明展开。</p>
+          </header>
+          <div class="table-wrap">
+            <table class="data-table">
+              <caption>表 1 / 页面清单与核心内容</caption>
+              <thead>
+                <tr>
+                  <th scope="col">序号</th>
+                  <th scope="col">页面</th>
+                  <th scope="col">文件</th>
+                  <th scope="col">核心内容</th>
+                  <th scope="col">关键数据 / 案例</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>01</td>
+                  <td>总览</td>
+                  <td><a href="index.html">index.html</a></td>
+                  <td>主题导入、章节索引、研发投入数据、时间线与“四个面向”</td>
+                  <td>3.93 万亿元 R&amp;D、2.80% 投入强度、GII 第 10 位</td>
+                </tr>
+                <tr>
+                  <td>02</td>
+                  <td>逐梦九天</td>
+                  <td><a href="space.html">space.html</a></td>
+                  <td>载人航天、月球探测、行星探测、北斗导航与航天精神</td>
+                  <td>嫦娥六号 1935.3 克、天问二号 2026-12-05 采样、空间站</td>
+                </tr>
+                <tr>
+                  <td>03</td>
+                  <td>向海图强</td>
+                  <td><a href="ocean.html">ocean.html</a></td>
+                  <td>深海装备、海上风电、可再生能源装机与海洋经济</td>
+                  <td>7062 米、10909 米、“梦想”号、4739 万千瓦</td>
+                </tr>
+                <tr>
+                  <td>04</td>
+                  <td>数智跃迁</td>
+                  <td><a href="digital.html">digital.html</a></td>
+                  <td>5G 网络、全国一体化算力网、工业互联网与前沿计算</td>
+                  <td>483.8 万个 5G 基站、94.4 EFLOPS、2.3 万个项目</td>
+                </tr>
+                <tr>
+                  <td>05</td>
+                  <td>创新生态</td>
+                  <td><a href="innovation.html">innovation.html</a></td>
+                  <td>研发投入、创新集群、高价值专利、教育科技人才协同</td>
+                  <td>2.80%、7.21%、25 个集群、236 万件专利</td>
+                </tr>
+                <tr>
+                  <td>06</td>
+                  <td>科技为民</td>
+                  <td><a href="life.html">life.html</a></td>
+                  <td>国产大飞机、新能源汽车、铁路网、科技兴农与健康生活</td>
+                  <td>400 万人次、47.9%、5.0 万公里、1.43 万亿斤</td>
+                </tr>
+                <tr>
+                  <td>07</td>
+                  <td>关于本站</td>
+                  <td><a href="about.html">about.html</a></td>
+                  <td>作业说明、页面清单、设计说明、关键代码、数据来源、自检清单、截图与反馈表单</td>
+                  <td>7 页、div + CSS、纯 HTML / CSS</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">所有页面共享同一套左侧固定导航与页脚；首页与任一子页之间均可通过左侧导航、章节索引、底部翻页和页脚导航互相到达。</p>
+        </div>
+      </section>
+
+      <!-- 03 设计说明 -->
+      <section class="section" id="design">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">03</span>DESIGN NOTES</p>
+            <h2>设计语言：工业编辑风，克制而清晰</h2>
+            <p class="section-desc">视觉系统以纸白 #ffffff、墨黑 #191919 为主，唯一信号黄 #fffa00 用于当前导航、关键数字与强调线。重构版保留原站的工业编辑风，改用浮动、定位、渐变与伪元素实现。</p>
+          </header>
+          <div class="columns clearfix">
+            <div class="column-item">
+              <span class="column-kicker">01 / LAYOUT</span>
+              <h3 class="column-title">版式</h3>
+              <p class="column-text">左侧为 216px 固定导航，正文区最大宽度 1120px。首页主视觉按 54% / 42% 浮动分栏，内容区按 56% / 38% 分栏，三列栏目按 33.33% 浮动分栏；浮动容器统一使用 clearfix 清除浮动。</p>
+            </div>
+            <div class="column-item">
+              <span class="column-kicker">02 / COLOR</span>
+              <h3 class="column-title">色彩</h3>
+              <p class="column-text">纸白 #ffffff 与墨色 #191919 构成主色，信号黄 #fffa00 只用于当前导航、关键数字、强调线和色带；深色数据区与页脚使用 #141414，并用径向渐变与重复线性渐变叠加轻微纹理。</p>
+            </div>
+            <div class="column-item">
+              <span class="column-kicker">03 / TYPE</span>
+              <h3 class="column-title">字体</h3>
+              <p class="column-text">通过 @font-face 在本地加载 Archivo、Outfit 与 Space Grotesk 三套 woff2 字体；中文使用“微软雅黑”等系统字体回退。全部字体与 OFL 许可证随包附带，断网也能正常显示。</p>
+            </div>
+          </div>
+          <div class="matrix clearfix">
+            <div class="matrix-cell">
+              <span class="matrix-no">01 / BOUNDARY</span>
+              <h3 class="matrix-title">克制使用装饰元素</h3>
+              <p class="matrix-desc">用章节编号、细线、大字号数字与留白建立编辑感；不使用发光描边、切角卡片、动画或多余装饰，保证长文阅读与数据呈现清晰。</p>
+            </div>
+            <div class="matrix-cell">
+              <span class="matrix-no">02 / SIGNAL YELLOW</span>
+              <h3 class="matrix-title">黄色只作为信号色</h3>
+              <p class="matrix-desc">信号黄用于当前导航项、重要数字、重点按钮、图版强调与少量色带，不在大面积正文或小字中滥用，保证对比度与层级。</p>
+            </div>
+            <div class="matrix-cell">
+              <span class="matrix-no">03 / ORIGINAL ART</span>
+              <h3 class="matrix-title">原创图解，不冒充官方</h3>
+              <p class="matrix-desc">站内 12 幅 SVG 全部为项目原创示意图或数据图；不采用未授权新闻照片，也不使用官方标识制造“官方发布”的错觉。</p>
+            </div>
+            <div class="matrix-cell">
+              <span class="matrix-no">04 / PURE CODE</span>
+              <h3 class="matrix-title">纯 HTML + CSS</h3>
+              <p class="matrix-desc">不使用 JavaScript、Flex、Grid、CSS 变量、预处理器或前端框架；原版的深色切换与移动抽屉已移除，回到顶部改为 #top 锚点，交互演示改用 :hover、:active、:target 与表单控件。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 关键代码 -->
+      <section class="section section-gray" id="code">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">04</span>CODE NOTES</p>
+            <h2>关键代码：div + CSS 布局与导航当前态</h2>
+            <p class="section-desc">导航当前态不依赖脚本判断：每一页在 HTML 中给当前链接加上 current 类，CSS 使用类选择器、伪元素 ::before 与定位完成黄底墨字和左侧墨条；鼠标悬停、按下时分别触发 :hover 与 :active。</p>
+          </header>
+          <div class="code-grid clearfix">
+            <div class="code-col">
+              <h3 class="subhead">① 导航当前态：HTML 标记</h3>
+              <div class="code-block">&lt;a class="nav-link current" href="space.html"&gt;
+  &lt;span class="nav-no"&gt;02&lt;/span&gt;
+  &lt;span class="nav-text"&gt;
+    &lt;span class="nav-name"&gt;逐梦九天&lt;/span&gt;
+    &lt;span class="nav-en"&gt;Space&lt;/span&gt;
+  &lt;/span&gt;
+&lt;/a&gt;</div>
+              <p class="body-copy">以“逐梦九天”页为例，当前链接在 <span class="mono">nav-link</span> 后增加 <span class="mono">current</span> 类；首页、向海图强等页面只需把 <span class="mono">current</span> 放到对应链接上。</p>
+            </div>
+            <div class="code-col">
+              <h3 class="subhead">② 导航当前态：CSS 样式</h3>
+              <div class="code-block">.nav-link.current {
+  background-color: #fffa00;
+  color: #191919;
+  font-weight: 700;
+}
+
+.nav-link.current::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  bottom: 9px;
+  left: 0;
+  width: 4px;
+  background-color: #191919;
+}</div>
+              <p class="body-copy">类选择器负责黄底、墨字与粗体；伪元素 <span class="mono">::before</span> 配合绝对定位绘制左侧 4px 墨条，父元素 <span class="mono">.nav-link</span> 使用相对定位作为参照。</p>
+            </div>
+          </div>
+          <div class="code-grid clearfix">
+            <div class="code-col">
+              <h3 class="subhead">③ 页脚标题一：显示站点名称</h3>
+              <div class="code-block">&lt;footer class="site-footer"&gt;
+  &lt;div class="footer-intro"&gt;
+    &lt;p class="footer-statement"&gt;……&lt;/p&gt;
+    &lt;span class="footer-id-label"&gt;主题网站 / SITE NAME&lt;/span&gt;
+    &lt;!-- 页脚用 h1 显示站点名称 --&gt;
+    &lt;h1 class="footer-id"&gt;科技强国&lt;/h1&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;</div>
+              <p class="body-copy">每个页面的页脚都只放一个真实 <span class="mono">h1</span>，内容为“科技强国”；页面主标题使用 <span class="mono">div</span> 呈现，章节标题从 <span class="mono">h2</span> 开始。</p>
+            </div>
+            <div class="code-col">
+              <h3 class="subhead">④ div + CSS 浮动两栏骨架</h3>
+              <div class="code-block">&lt;div class="section"&gt;
+  &lt;div class="section-inner clearfix"&gt;
+    &lt;div class="split-left"&gt;
+      &lt;ol class="rows"&gt;……&lt;/ol&gt;
+    &lt;/div&gt;
+    &lt;div class="split-right"&gt;
+      &lt;figure&gt;……&lt;/figure&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</div>
+              <p class="body-copy">两栏由 <span class="mono">.split-left</span> 与 <span class="mono">.split-right</span> 左右浮动组成；<span class="mono">.clearfix::after</span> 生成块级空内容并声明 <span class="mono">clear: both</span>，撑开父容器高度，避免后续内容上移。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 数据来源 -->
+      <section class="section" id="sources">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">05</span>DATA SOURCES</p>
+            <h2>数据来源与口径说明</h2>
+            <p class="section-desc">站内数据优先采用国家部委、国际组织和权威媒体的公开信息，并在各页面标注统计时点。以下为本站引用的主要来源。</p>
+          </header>
+          <p class="body-copy">口径说明：2025 年 R&amp;D 经费、投入强度与基础研究占比采用国家统计局 2026 年 10 月最终公报解读口径（39288.2 亿元、2.80%、2834.6 亿元、7.21%），不使用 2026 年 2 月统计公报中的初步核算数据；2026 年全球创新指数采用 WIPO 新闻稿与国家知识产权局解读；其他年度数据均以对应部委发布的年度统计公报或年终报道为准。</p>
+          <details class="info-details" open>
+            <summary>口径说明：为什么 2025 年 R&amp;D 数据采用“最终公报解读口径”？</summary>
+            <div class="details-body">2026 年初的统计公报先发布初步核算数据，2026 年 10 月国家统计局发布最终公报解读，对 R&amp;D 经费、投入强度与基础研究经费占比进行了核定。为避免同一页面出现前后不一致的数字，本站统一采用最终公报解读口径：R&amp;D 经费 39288.2 亿元、比上年增长 8.2%、投入强度 2.80%、基础研究经费 2834.6 亿元、占 R&amp;D 经费 7.21%。</div>
+          </details>
+          <ul class="source-list">
+            <li class="source-item">
+              <span class="source-no">01</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.stats.gov.cn/sj/sjjd/202610/t20261016_1965511.html" target="_blank">国家统计局：2025 年全国科技经费投入统计公报解读（2026-10-16）</a>
+                <p class="source-desc">2025 年 R&amp;D 经费 39288.2 亿元、投入强度 2.80%、基础研究经费 2834.6 亿元（占 7.21%）的最终公报解读口径。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">02</span>
+              <div class="source-body">
+                <a class="source-link" href="https://wap.miit.gov.cn/jgsj/yxj/xxfb/art/2026/art_ba84699fb1bc4341af494442525ad142.html" target="_blank">工业和信息化部：2025 年通信业统计公报</a>
+                <p class="source-desc">5G 基站 483.8 万个、5G 用户 12.04 亿户、5G-A 覆盖 330 多个城市等通信业年度数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">03</span>
+              <div class="source-body">
+                <a class="source-link" href="https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2026/art_5c99d65350f7452f999e8efcb1ee2d6a.html" target="_blank">工业和信息化部：2025 年通信业统计公报解读（含算力与工业互联网数据）</a>
+                <p class="source-desc">可调度智能算力 94.4 EFLOPS、同比增长 87.6%、数据中心机架 93.8 万架、“5G+工业互联网”项目超 2.3 万个等数据参考。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">04</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.wipo.int/pressroom/zh/articles/2026/article_0014.html" target="_blank">世界知识产权组织：2026 年全球创新指数新闻稿</a>
+                <p class="source-desc">2026 年全球创新指数中国排名全球第 10 位、25 个全球百强创新集群等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">05</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.cnipa.gov.cn/art/2026/10/21/art_55_208668.html" target="_blank">国家知识产权局：2026 年全球创新指数相关解读（2026-10-21）</a>
+                <p class="source-desc">高价值发明专利 236 万件、每万人口 16.8 件，以及创新产出排名第 5 等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">06</span>
+              <div class="source-body">
+                <a class="source-link" href="https://wap.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_4c5ed7009d21485da32b2a01abcf2819.html" target="_blank">工业和信息化部：2025 年新能源汽车产业发展情况</a>
+                <p class="source-desc">2025 年新能源汽车产量 1662.6 万辆、销量 1649 万辆、同比增速与新车销量占比等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">07</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.gov.cn/yaowen/liebiao/202601/content_7054738.htm" target="_blank">中国政府网：2025 年新能源汽车产销与出口数据</a>
+                <p class="source-desc">新能源汽车出口 261.5 万辆、同比增长 103.7%、连续 11 年全球第一等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">08</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.nra.gov.cn/xwzx/zlzx/hytj/202605/P020260529633504739062.pdf" target="_blank">国家铁路局：2025 年铁道统计公报（2026-05-29）</a>
+                <p class="source-desc">全国铁路营业里程 16.5 万公里、高铁营业里程 5.0 万公里、覆盖 97% 的 50 万人口以上城市、全年投资 9015 亿元等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">09</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.nea.gov.cn/20260212/742b8c6a078347b0b39de676c05c5d58/c.html" target="_blank">国家能源局：2025 年可再生能源并网运行情况（2026-02-12）</a>
+                <p class="source-desc">可再生能源装机 23.4 亿千瓦、占总装机 60%、风光合计 18.4 亿千瓦、海上风电累计并网 4739 万千瓦等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">10</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.gov.cn/zhengce/202608/content_7077597.htm" target="_blank">中国政府网：2025 年粮食产量与农业科技相关发布</a>
+                <p class="source-desc">2025 年粮食产量 1.43 万亿斤、农业科技进步贡献率超 64%、耕种收综合机械化率 76.7% 等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">11</span>
+              <div class="source-body">
+                <a class="source-link" href="http://www.caacnews.com.cn/hy/202605/t20260520_1395100_wap.html" target="_blank">中国民航报：C919 运营与交付数据（2026-05-20）</a>
+                <p class="source-desc">C919 累计载客突破 400 万人次、C909 累计载客突破 3000 万人次、国产民用运输飞机在册 220 架等数据。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">12</span>
+              <div class="source-body">
+                <a class="source-link" href="https://news.cctv.com/2026/12/05/ARTI8Rxl4OpFtDIbVqhVg0gi261205.shtml" target="_blank">央视网：天问二号成功对小行星 2016HO3 首次采样（2026-12-05）</a>
+                <p class="source-desc">天问二号于 2026 年 12 月 5 日完成小行星 2016HO3 首次采样的任务信息。</p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-no">13</span>
+              <div class="source-body">
+                <a class="source-link" href="https://www.cmse.gov.cn/xwzx/yzjz/" target="_blank">中国载人航天工程官网：新闻与任务信息</a>
+                <p class="source-desc">中国空间站全面建成、神舟系列任务与神舟二十四号发射等信息来源。</p>
+              </div>
+            </li>
+          </ul>
+          <p class="note">外链均为公开可访问的官方或权威媒体页面；若链接因发布机构页面调整而失效，可在搜索引擎中以标题关键词检索原文。</p>
+        </div>
+      </section>
+
+      <!-- 06 自检清单 -->
+      <section class="section section-gray" id="selfcheck">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">06</span>QUALITY CHECK</p>
+            <h2>自检清单</h2>
+            <p class="section-desc">交付前对页面链接、导航状态、页脚标题一、知识点范围与离线资源逐项检查，并用 Edge 无头浏览器在 1440px 宽度下渲染核对。</p>
+          </header>
+          <ol class="rows">
+            <li class="rows-item">
+              <span class="rows-no">01</span>
+              <div class="rows-body">
+                <h3 class="rows-title">页面与链接</h3>
+                <p class="rows-desc">7 个页面均可经由左侧固定导航、章节索引、底部翻页和页脚导航互相到达，链接均使用相对路径；页内锚点与 about.html#sources 等跨页锚点正常工作。</p>
+              </div>
+            </li>
+            <li class="rows-item">
+              <span class="rows-no">02</span>
+              <div class="rows-body">
+                <h3 class="rows-title">导航当前态</h3>
+                <p class="rows-desc">每一页当前链接均带 current 类，显示黄底墨字、粗体与左侧 4px 墨条；页脚当前项同步显示为信号黄；鼠标悬停和按下分别触发 :hover 与 :active。</p>
+              </div>
+            </li>
+            <li class="rows-item">
+              <span class="rows-no">03</span>
+              <div class="rows-body">
+                <h3 class="rows-title">页脚标题一</h3>
+                <p class="rows-desc">每一页的页脚均包含且仅包含 1 个真实 h1：&lt;h1 class="footer-id"&gt;科技强国&lt;/h1&gt;；页面主标题使用 div 呈现，章节标题从 h2 开始。</p>
+              </div>
+            </li>
+            <li class="rows-item">
+              <span class="rows-no">04</span>
+              <div class="rows-body">
+                <h3 class="rows-title">div + CSS 布局</h3>
+                <p class="rows-desc">首页主视觉、章节索引、数据区块、三列栏目、表格与页脚分别采用浮动、定位、display 与清除浮动完成；代码中不含 flex、grid、CSS 变量、媒体查询与脚本。</p>
+              </div>
+            </li>
+            <li class="rows-item">
+              <span class="rows-no">05</span>
+              <div class="rows-body">
+                <h3 class="rows-title">知识点范围与离线可用</h3>
+                <p class="rows-desc">仅使用 HTML5 与 CSS3 课程第 1—7 章知识点；图片均提供 alt 文本，字体、SVG 与样式全部本地加载，断网也可正常浏览。</p>
+              </div>
+            </li>
+          </ol>
+          <div class="check-progress clearfix">
+            <p>交付自检通过率 <progress value="5" max="5">5 / 5</progress> 5 / 5 项</p>
+            <p>课程章节覆盖度 <meter value="7" min="0" max="7" low="3" high="5" optimum="7">7 / 7 章</meter> 7 / 7 章</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 截图展示 -->
+      <section class="section" id="gallery">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">07</span>SCREENSHOTS</p>
+            <h2>网页效果图与主要代码截图</h2>
+            <p class="section-desc">以下截图由本地 Edge 无头浏览器对重构版页面与关键代码实际渲染生成，原始 PNG 文件同时保存在 docs/截图 目录中，可用于插入作业说明电子文档。</p>
+          </header>
+          <div class="gallery clearfix">
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/01-首页效果图.png" alt="首页效果图：科技强国主题网站总览页">
+                <figcaption class="figcap clearfix"><b>图 01</b><span>首页效果图（1440px）</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/02-逐梦九天-导航当前状态.png" alt="逐梦九天页效果图：左侧导航“逐梦九天”显示黄底墨字当前状态">
+                <figcaption class="figcap clearfix"><b>图 02</b><span>逐梦九天页：左侧导航当前状态</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/03-向海图强-页面效果图.png" alt="向海图强页效果图：深海装备与蓝色能源">
+                <figcaption class="figcap clearfix"><b>图 03</b><span>向海图强页效果图</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/04-数智跃迁-页面效果图.png" alt="数智跃迁页效果图：5G、算力与前沿计算">
+                <figcaption class="figcap clearfix"><b>图 04</b><span>数智跃迁页效果图</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/05-创新生态-页面效果图.png" alt="创新生态页效果图：研发投入与创新集群">
+                <figcaption class="figcap clearfix"><b>图 05</b><span>创新生态页效果图</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/06-科技为民-页面效果图.png" alt="科技为民页效果图：C919 与民生科技数据">
+                <figcaption class="figcap clearfix"><b>图 06</b><span>科技为民页效果图</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/07-关于本站-页面效果图.png" alt="关于本站页效果图：作业说明与站点结构">
+                <figcaption class="figcap clearfix"><b>图 07</b><span>关于本站页效果图</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/08-代码-导航当前态.png" alt="主要代码截图：导航当前态的 HTML 与 CSS">
+                <figcaption class="figcap clearfix"><b>图 08</b><span>主要代码截图：导航当前态</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/09-代码-页脚标题一.png" alt="主要代码截图：页脚用 h1 显示站点名称">
+                <figcaption class="figcap clearfix"><b>图 09</b><span>主要代码截图：页脚标题一 h1</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-item">
+              <figure class="gallery-frame">
+                <img src="docs/截图/10-代码-浮动两栏布局.png" alt="主要代码截图：div + CSS 浮动两栏与清除浮动">
+                <figcaption class="figcap clearfix"><b>图 10</b><span>主要代码截图：浮动两栏与清除浮动</span></figcaption>
+              </figure>
+            </div>
+          </div>
+          <p class="note">截图说明：页面效果图统一采用桌面端 1440px 宽度；代码截图由专门排版的代码卡片渲染生成，展示导航当前态、页脚标题一与浮动两栏骨架，对应源文件位于 css/style.css 与各页面 HTML。</p>
+        </div>
+      </section>
+
+      <!-- 08 学习反馈表单 -->
+      <section class="section section-gray" id="feedback">
+        <div class="section-inner">
+          <header class="section-head">
+            <p class="section-tag"><span class="sec-no">08</span>FEEDBACK FORM</p>
+            <h2>给本站留一条建议</h2>
+            <p class="section-desc">本表单用于演示 HTML5 表单控件与 CSS 表单样式，包含单行文本框、邮箱、下拉列表、单选按钮、复选框、滑块、日期与多行文本域。页面为纯静态作品，不会收集或上传填写内容。</p>
+          </header>
+          <div class="form-layout clearfix">
+            <div class="form-aside">
+              <h3 class="subhead">填写说明</h3>
+              <p class="body-copy">带 <strong>*</strong> 号的“称呼”为必填项；邮箱使用 <span class="mono">type="email"</span> 进行基础格式校验；滑块与日期分别使用 HTML5 新增的 <span class="mono">type="range"</span> 与 <span class="mono">type="date"</span> 控件。</p>
+              <p class="body-copy">点击“重置内容”可恢复默认值。所有输入控件均用 CSS 属性选择器 <span class="mono">input[type="..."]</span> 统一设置边框、内边距、背景与悬停样式。</p>
+              <details class="info-details">
+                <summary>这个表单为什么不会提交数据？</summary>
+                <div class="details-body">本站未使用 JavaScript，也没有后端服务。form 的 action 指向本页锚点 #feedback，仅用于演示控件；提交后页面回到表单位置，不会保存或上传任何信息。</div>
+              </details>
+            </div>
+            <form class="form-box" action="about.html#feedback" method="get">
+              <div class="form-row clearfix">
+                <label class="form-label" for="nickname">称呼 <em>*</em></label>
+                <div class="form-field">
+                  <input type="text" id="nickname" name="nickname" placeholder="请输入你的称呼" maxlength="20" required>
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <label class="form-label" for="email">邮箱</label>
+                <div class="form-field">
+                  <input type="email" id="email" name="email" placeholder="name@example.com">
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <label class="form-label" for="identity">身份</label>
+                <div class="form-field">
+                  <select id="identity" name="identity">
+                    <option value="student" selected>在校学生</option>
+                    <option value="teacher">教师</option>
+                    <option value="other">其他读者</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <span class="form-label">最喜欢栏目</span>
+                <div class="form-field">
+                  <label class="choice"><input type="radio" name="favorite" value="space" checked> 逐梦九天</label>
+                  <label class="choice"><input type="radio" name="favorite" value="ocean"> 向海图强</label>
+                  <label class="choice"><input type="radio" name="favorite" value="digital"> 数智跃迁</label>
+                  <label class="choice"><input type="radio" name="favorite" value="life"> 科技为民</label>
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <span class="form-label">想继续了解</span>
+                <div class="form-field">
+                  <label class="choice"><input type="checkbox" name="topics" value="space" checked> 航天</label>
+                  <label class="choice"><input type="checkbox" name="topics" value="ocean"> 深海</label>
+                  <label class="choice"><input type="checkbox" name="topics" value="ai"> 人工智能</label>
+                  <label class="choice"><input type="checkbox" name="topics" value="life"> 民生科技</label>
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <label class="form-label" for="score">内容评分</label>
+                <div class="form-field">
+                  <input type="range" id="score" name="score" min="1" max="10" step="1" value="9">
+                  <span class="form-hint">1—10 分，默认 9 分</span>
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <label class="form-label" for="visit">访问日期</label>
+                <div class="form-field">
+                  <input type="date" id="visit" name="visit">
+                </div>
+              </div>
+              <div class="form-row clearfix">
+                <label class="form-label" for="message">留言建议</label>
+                <div class="form-field">
+                  <textarea id="message" name="message" rows="4" cols="40" placeholder="请写下你对页面内容、版式或代码的建议……"></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <input type="submit" value="提交反馈">
+                <input type="reset" value="重置内容">
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 页面翻页 -->
+      <div class="section section-tight">
+        <div class="section-inner">
+          <nav class="pager clearfix">
+            <a class="pager-link" href="life.html">
+              <span class="pager-kicker">← PREV / 上一页 · 06</span>
+              <span class="pager-title">科技为民</span>
+              <span class="pager-desc">写进日常生活的科技答卷</span>
+            </a>
+            <a class="pager-link" href="index.html">
+              <span class="pager-kicker">NEXT / 下一页 · 01 →</span>
+              <span class="pager-title">总览</span>
+              <span class="pager-desc">科技强国主题网站 · 创新坐标</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+      </div>
+
+      <!-- 页脚：每页仅一个真实 h1，用于显示站点名称 -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-main clearfix">
+            <div class="footer-intro">
+              <p class="footer-kicker">FIELD NOTES / 科技强国主题网站</p>
+              <p class="footer-statement">以科技创新为笔，书写强国建设的时代答卷。</p>
+              <span class="footer-id-label">主题网站 / SITE NAME</span>
+              <h1 class="footer-id">科技强国</h1>
+            </div>
+            <div class="footer-nav-wrap">
+              <p class="footer-nav-title">站点导航 / SITE INDEX</p>
+              <div class="footer-nav clearfix">
+            <a href="index.html"><span>01 总览</span><span class="fn-arrow">↗</span></a>
+            <a href="space.html"><span>02 逐梦九天</span><span class="fn-arrow">↗</span></a>
+            <a href="ocean.html"><span>03 向海图强</span><span class="fn-arrow">↗</span></a>
+            <a href="digital.html"><span>04 数智跃迁</span><span class="fn-arrow">↗</span></a>
+            <a href="innovation.html"><span>05 创新生态</span><span class="fn-arrow">↗</span></a>
+            <a href="life.html"><span>06 科技为民</span><span class="fn-arrow">↗</span></a>
+            <a href="about.html" class="current"><span>07 关于本站</span><span class="fn-arrow">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom clearfix">
+            <p class="footer-copy">© 2026 科技强国主题网站 · 课程作业作品 · 非官方站点</p>
+            <p class="footer-meta">数据口径截至 2026 年 12 月 · <a href="about.html#sources">数据来源与说明</a> · <a href="#top">回到顶部 ↑</a></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

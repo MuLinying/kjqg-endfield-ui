@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" >
+<rect width="64" height="64" fill="#fffa00"/>
+<rect x="8" y="8" width="48" height="48" fill="none" stroke="#141414" stroke-width="3"/>
+<text x="32" y="43" font-family="'Microsoft YaHei', 'Noto Sans SC', 'PingFang SC', sans-serif" font-size="32" font-weight="800" fill="#141414" text-anchor="middle" letter-spacing="0" opacity="1">科</text>
+</svg>
